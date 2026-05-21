@@ -1058,7 +1058,9 @@ export default function LeenAIPortfolio() {
             LinkedIn
           </a>
           <a
-            href="tel:0556730307"
+            href="https://wa.me/966556730307"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center justify-center rounded-2xl bg-[#C084FC] px-6 py-4 font-medium text-[#12051F] transition hover:-translate-y-0.5 hover:bg-[#E9D5FF]"
           >
             0556730307
